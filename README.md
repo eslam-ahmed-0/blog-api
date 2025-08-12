@@ -203,9 +203,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Mongoose](https://mongoosejs.com/)
 - [JWT](https://jwt.io/)
 - [Swagger](https://swagger.io/)
-
-## Contact
-
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter) - email@example.com
-
-Project Link: [https://github.com/yourusername/blog-api](https://github.com/yourusername/blog-api)
+- 
